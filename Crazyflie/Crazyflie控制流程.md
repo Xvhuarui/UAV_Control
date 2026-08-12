@@ -38,13 +38,13 @@
 
 ## 1.2 硬件连接
 
-&emsp;&emsp;动捕数据通过网线与地面站电脑连接，通过设置IP地址实现数据传输。之后地面站电脑通过CrazyRadio PA与Crazyflie连接，将动捕数据以及轨迹位置信息发送给Crazyflie，Crazyflie根据数据进行控制。
+&emsp;&emsp;动捕数据通过网线与地面站电脑连接，通过设置IP地址实现数据传输。之后地面站电脑通过CrazyRadio PA与Crazyflie连接，将动捕数据以及轨迹位置信息发送给Crazyflie，Crazyflie根据数据进行控制。（注：该过程主要表现动捕系统数据注入无人机过程）
 
 <div align=center>
     <img src="./Assets/Crazyflie硬件连接.png" width=90%>
 </div>
 
-&emsp;&emsp;在设置中找到以太网并设置“编辑IP分配”为手动，将“IP地址”设置为10.1.1.198，”子网掩码“设置为255.255.255.0，即可与动捕系统进行通讯，并关闭防火墙和网络拦截软件。（注：该设置在后续外部网络使用时会连接错误，只需将“编辑IP分配”设置为自动即可。）
+&emsp;&emsp;在“网络和Internet”设置中找到”以太网“并设置“IP分配”为手动，点击“IPv4”按钮并将“IP地址”设置为10.1.1.198，”子网掩码“设置为255.255.255.0，即可与动捕系统进行通讯，并关闭防火墙和网络拦截软件。（注：该设置在后续外部网络使用时会连接错误，只需将“编辑IP分配”设置为自动即可。）
 
 # 2. 程序讲解
 
@@ -458,6 +458,6 @@ else:
 -   官方文档：<a href="./Crazyflie_Control/Manual">部分官方文档</a>
 -   开源代码：<a href="./Crazyflie_Control/Crazyflie_Github">Crazyflie_Github</a>
 -   购买链接：<a href="https://shop486158982.world.taobao.com/category.htm?spm=tbpc.boughtlist.order_shopname.1.69612e8dEQsRoi">石头实验室</a>
--   地面站驱动安装包：
+-   地面站驱动安装包：<a href="./Crazyflie_Control/GroundStation/zadig-2.9.exe">zadig-2.9.exe</a>
 -   地面站驱动安装教程：<a href="https://www.bitcraze.io/documentation/repository/crazyradio-firmware/master/building/usbwindows/">地面站驱动安装教程链接</a>
--   地面站安装包：
+-   地面站安装包：<a href="./Crazyflie_Control/GroundStation/cfclient-win32-install-2020.09.1.exe">cfclient-win32-install-2020.09.1.exe</a>
